@@ -1,0 +1,24 @@
+*{
+    background-color: rgb(89, 150, 203);
+}
+.p3{
+    color: darkblue;
+    background-color: aliceblue;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    width: 500px;
+    font-size: larger;
+    f
+}
+#lh{
+    color: blueviolet;
+    background-color: aliceblue;
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+#malbok{
+    font-size: large;
+    color: brown;
+    background-color: aqua;
+    font-weight: 900;
+}
